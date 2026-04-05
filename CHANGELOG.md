@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/mosesgameli/star/compare/v0.1.0...v0.1.1) (2026-04-05)
+
+
+### Documentation
+
+* add deprecation notice — project renamed to Bustan ([fdee829](https://github.com/mosesgameli/star/commit/fdee82909d99701badd0904f6dd3c61f2bb0e9f9))
+
 ## [0.1.0](https://github.com/mosesgameli/star/compare/v0.0.1...v0.1.0) (2026-04-04)
 
 
