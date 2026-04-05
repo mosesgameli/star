@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> ## ⚠️ This project has been renamed
+>
+> **star** has been renamed to **Bustan** and is now maintained at:
+>
+> **👉 https://github.com/bustanhq/bustan**
+>
+> This repository is no longer active. Please use the new location for all issues, contributions, and future development.
+
 # star
 
 star is an architecture-first Python web framework for teams that like Starlette's runtime but want stronger application structure.
