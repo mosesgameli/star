@@ -44,7 +44,7 @@ dev = [
     "pytest-cov>=7.1.0,<8.0.0",
     "ruff>=0.15.9,<0.16.0",
     "ty",
-    "uvicorn>=0.34.0,<1.0.0",
+    "uvicorn>=0.44.0,<1.0.0",
 ]
 
 [tool.pytest.ini_options]
